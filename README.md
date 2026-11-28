@@ -479,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0707-design-linked-list) |
+| [0933-number-of-recent-calls](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0933-number-of-recent-calls) |
 ## Combinatorics
 |  |
 | ------- |
@@ -505,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0933-number-of-recent-calls) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Tree
 |  |
@@ -538,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0279-perfect-squares) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
