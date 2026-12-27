@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0168-excel-sheet-column-title) |
 | [0223-rectangle-area](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0223-rectangle-area) |
 | [0279-perfect-squares](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0415-add-strings) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -556,4 +557,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0933-number-of-recent-calls) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SakshamShandilya01/Leet-Code-Python/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
